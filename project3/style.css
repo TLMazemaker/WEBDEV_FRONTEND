@@ -1,3 +1,11 @@
+h1 {
+    text-align: center;
+}
+
+table {
+    margin: 0 auto;
+}
+
 table, th, td {
     border: 1px solid #000000;
 }
@@ -21,4 +29,8 @@ table:not(#tabel-jadwal) {
 
 h1 {
     margin: 10px 0;
+}
+
+footer {
+    text-align: center;
 }
