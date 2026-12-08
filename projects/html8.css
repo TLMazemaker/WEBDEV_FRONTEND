@@ -1,0 +1,61 @@
+body {
+    background-color: #c6c6c6;
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 1.5%;
+    border-radius: 10px;
+}
+
+.navigation li {
+    display: inline-block;
+    padding: 1%;
+    transition: background-color 0.3s;
+}
+
+.navigation li:hover {
+    background-color: #c6c6c6;
+}
+
+.navigation li a {
+    text-decoration: none;
+    color: black;
+}
+
+h2, .books li .title {
+    background-color: #ffffff;
+    width: fit-content;
+    padding: 2%;
+    border-radius: 10px;
+}
+
+.books {
+    display: flex;
+    justify-content: left;
+    flex-direction: row;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+
+.books li {
+    display: inline-block;
+    text-align: center;
+    margin: 0 1.5%;
+}
+
+.books li .book-cover {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.books li .title {
+    margin: 2% auto;
+}
+
+@media(max-width: 600px) {
+    .books {
+        flex-direction: column;
+    }
+
+}

@@ -1,0 +1,139 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #1e1e1e;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 55px;
+    background: #252526;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    gap: 15px;
+}
+
+.logo {
+    color: #61aaff;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+button, select {
+    background: #333;
+    color: white;
+    border: 1px solid #444;
+    padding: 9px 13px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover { background: #454545; }
+
+#run {
+    background: #16834a;
+    border: none;
+}
+
+.workspace {
+    display: flex;
+    height: calc(100vh - 55px);
+}
+
+.sidebar {
+    width: 175px;
+    background: #252526;
+    padding: 15px 10px;
+    flex-shrink: 0;
+}
+
+.sidebar h4 {
+    color: #aaa;
+    font-size: 11px;
+    margin: 5px;
+}
+
+.file {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 4px 0;
+    border: none;
+    background: transparent;
+}
+
+.file.active {
+    background: #37373d;
+    color: #61aaff;
+}
+
+.main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.tabs {
+    display: flex;
+    background: #252526;
+    overflow-x: auto;
+}
+
+.tab {
+    border: none;
+    border-radius: 0;
+    background: #2d2d2d;
+    white-space: nowrap;
+}
+
+.tab.active {
+    background: #1e1e1e;
+    border-top: 2px solid #168de2;
+}
+
+#editor {
+    flex: 1;
+    min-height: 200px;
+}
+
+.output-panel {
+    height: 35%;
+    min-height: 180px;
+    background: #181818;
+    border-top: 1px solid #444;
+    display: flex;
+    flex-direction: column;
+}
+
+.output-header {
+    padding: 10px;
+    background: #252526;
+    color: #aaa;
+    font-size: 12px;
+}
+
+#console {
+    flex: 1;
+    padding: 12px;
+    overflow: auto;
+    white-space: pre-wrap;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+#preview {
+    display: none;
+    flex: 1;
+    width: 100%;
+    border: none;
+    background: white;
+}
+
+@media(max-width: 600px) {
+    .sidebar { width: 105px; }
+    .workspace { height: calc(100vh - 55px); }
+}

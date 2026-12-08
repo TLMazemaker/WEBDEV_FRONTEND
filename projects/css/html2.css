@@ -1,0 +1,39 @@
+body {
+    background-color: #c6c6c6;
+    /* background: linear-gradient(to right, red, blue); */
+}
+
+.card {
+    width: 400px;
+    height: 550px;
+    /* background-color: #ffffff; */
+    background: linear-gradient(to bottom, #acf2ff, #ffffff);
+    margin: 50px auto; /* urutannya y lalu x */
+    border-radius: 10%;
+}
+
+.card-image, .title, .buttons, .description {
+    text-align: center;
+}
+
+.card-image img {
+    margin-top: 10%;
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+    cursor: not-allowed;
+}
+
+.buttons button {
+    background-color: #ffffff;
+    border-radius: 100%;
+    padding: 5%;
+}
+
+.buttons button:hover {
+    cursor: pointer;
+    background-color: #acf2ff;
+}

@@ -1,0 +1,30 @@
+body {
+    background-color: #c6c6c6;
+}
+
+div {
+    background-color: #ffffff;
+    width: fit-content;
+    margin: 0 auto;
+    max-width: 500px;
+    text-align: center;
+    padding: 1.5%;
+    border-radius: 20px;
+
+    p {
+        text-align: justify;
+    }
+
+    img {
+        border-radius: 20px;
+        width: 250px;
+    }
+}
+
+footer {
+    background-color: #ffffff;
+    padding: 1.5%;
+    border-radius: 20px;
+    margin: 20px 0;
+    text-align: center;
+}

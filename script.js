@@ -1,0 +1,25 @@
+const pages = [
+    ["Project 1 - Character Description", "project1/page1.html","Challenge: Buat Description akan suatu karakter."],
+    ["Project 2 - Page Berita", "project2/page1.html","Challenge: Buat Page Berita Anda sendiri."],
+    ["Project 3 - Table Exercise", "project3/page1.html","Challenge: Buat Tabel."],
+];
+
+const container = document.querySelector('.container');
+for (let page of pages) {
+    const div = document.createElement('div');
+    
+    let anchor = document.createElement('a');
+    anchor.href = page[1];
+    
+    let heading = document.createElement('h2');
+    heading.innerHTML = page[0];
+    anchor.appendChild(heading);
+
+    let text = document.createElement('p');
+    text.innerHTML = page[2];
+    anchor.appendChild(text);
+    
+    div.appendChild(anchor);
+
+    container.appendChild(div);
+}

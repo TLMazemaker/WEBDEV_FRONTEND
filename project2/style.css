@@ -1,0 +1,43 @@
+html, body {
+    scroll-behavior: smooth;
+}
+
+nav {
+    background-color: rgb(0, 166, 255);
+    border-radius: 20px;
+    padding: 1.5%;
+
+    a {
+        color: black;
+        text-decoration: none;
+        padding: 1.5%;
+    }
+}
+
+div {
+
+    padding: 1.5%;
+    border-radius: 20px;
+    
+    p {
+        text-align: justify;
+    }
+
+    img {
+        width: 300px;
+        border-radius: 20px;
+    }
+
+}
+
+.ganjil{
+    background-color: aquamarine;
+}
+
+.genap{
+    background-color: rgb(255, 143, 143);
+}
+
+footer {
+    text-align: center;
+}

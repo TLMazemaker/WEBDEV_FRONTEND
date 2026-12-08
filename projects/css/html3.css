@@ -1,0 +1,120 @@
+body {
+    background-color: #c6c6c6;
+    margin: 0;
+}
+
+nav, footer {
+    background-color: #ffffff;
+    padding: 2.5% 1.5%;
+    margin: 1.5%;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #000000;
+    padding: 0 1.5%;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    cursor: pointer;
+    background-color: #c6c6c6;
+}
+
+.banner {
+    width: 100%;
+    height: 400px;
+    margin: 1.5% 0;
+}
+
+#beranda, #tentang, .menu {
+    background-color: #ffffff;
+    margin: 0 1.5%;
+    padding: 1.5%;
+    border-radius: 20px;
+    text-align: justify;
+}
+
+#heading {
+    margin-left: 3%;
+}
+
+#foods {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 30px;
+    row-gap: 30px;
+    justify-content: center;
+}
+
+#foods .menu {
+    text-align: center;
+    margin: 3% auto;
+}
+
+#menus {
+    display: flex;
+    margin: 1.5% 0;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+
+#menus::-webkit-scrollbar {
+    display: none;
+}
+
+#menus img, #foods img {
+    width: 300px;
+    height: 250px;
+    border-radius: 25px;
+}
+
+.rating {
+    width: 15px !important;
+    height: 15px !important;
+}
+
+#maps {
+    display: flex;
+    justify-content: center;
+}
+
+#maps .contacts {
+    margin: 0 1.5%;
+}
+
+.contacts ul li {
+    list-style-type: none;
+}
+
+.contacts ul li a {
+    text-decoration: none;
+    color: #000000;
+    transition: color 0.3s;
+}
+
+.contacts ul li a:hover {
+    color: #0000ff;
+}
+
+#heading2 {
+    display: flex;
+    justify-content: center;
+}
+
+#my-form {
+    background-color: #ffffff;
+    width: fit-content;
+    padding: 2.5%;
+    border-radius: 10px;
+    margin: 100px auto;
+    text-align: center;
+}
+

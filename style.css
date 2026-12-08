@@ -1,0 +1,25 @@
+* {
+    background-color: #c6c6c6;
+    text-align: center;
+    color: #000000;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+
+    div, div *{
+        background-color: #ffffff;
+    }
+
+    div {
+        border-radius: 20px;
+        padding: 1.5%;
+    
+        a {
+            text-decoration: none;
+        }
+    }
+    
+}

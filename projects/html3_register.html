@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="css/html3.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="html3_beranda.html">Beranda</a>
+            <a href="html3_tentang.html">Tentang Kami</a>
+            <a href="html3_menu.html">Menu Makanan</a>
+            <a href="html3_hubungi.html">Hubungi Kami</a>
+            <a href="html3_login.html">Login</a>
+        </nav>
+    </header>
+    
+    <main>
+    
+        <form id="my-form" action="">
+            <h2>Daftar</h2>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Buat username" autocomplete="off" required> <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Buat password" required> <br>
+            <label for="gender">Jenis Kelamin</label>
+            <input type="radio" name="gender" value="male" id="male" checked> <label for="male">Laki-laki</label>
+            <input type="radio" name="gender" value="female" id="female"> <label for="female">Perempuan</label> <br>
+            <label for="dob">Tanggal Lahir</label>
+            <input type="date" id="dob" name="dob" required> <br> <br>
+            <input type="submit">
+
+            <p>Sudah punya akun? Login <a href="html3_login.html">disini.</a></p>
+        </form>
+
+    </main>
+
+    <footer style="position: absolute; bottom: 0; right: 0; left: 0;">
+        <p>Copyright &copy 2026 Jetrich Khowanto</p>
+    </footer>
+</body>
+</html>
