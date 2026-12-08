@@ -1,0 +1,24 @@
+table, th, td {
+    border: 1px solid #000000;
+}
+
+table:not(#tabel-jadwal) {
+    tr:nth-child(odd){
+        background-color: #ffffff;
+    }
+    tr:nth-child(even){
+        background-color: #7fffd4;
+    }
+}
+
+#total {
+    text-align: right;
+}
+
+.break-time {
+    text-align: center;
+}
+
+h1 {
+    margin: 10px 0;
+}

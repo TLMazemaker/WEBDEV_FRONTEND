@@ -1,3 +1,6 @@
+const year = new Date().getFullYear();
+document.querySelector('#year').innerHTML = year;
+
 const pages = [
     ["Project 1 - Character Description", "project1/page1.html","Challenge: Buat Description akan suatu karakter."],
     ["Project 2 - Page Berita", "project2/page1.html","Challenge: Buat Page Berita Anda sendiri."],
