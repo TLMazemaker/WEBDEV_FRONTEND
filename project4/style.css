@@ -3,6 +3,8 @@
     padding: 1.5%;
     background-color: #0000ff;
     gap: 25px;
+    overflow-x: scroll;
+    scrollbar-width: none;
 
     div {
         background-color: #ffffff;
@@ -10,8 +12,18 @@
         border-radius: 20px;
 
         img {
-            width: 350px;
-            height: 450px;
+            width: 250px;
+            height: 350px;
+            transition: transform 0.3s;
         }
+
     }
+
+    div:hover img {
+        transform: scale(1.1);
+    }
+}
+
+h1 {
+    text-align: center;
 }
