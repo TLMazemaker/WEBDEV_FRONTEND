@@ -20,7 +20,7 @@ function showProjects(){
         let heading = document.createElement('h2');
         heading.innerHTML = page[0];
         anchor.appendChild(heading);
-        
+
         let text = document.createElement('p');
         text.innerHTML = page[2];
         anchor.appendChild(text);
