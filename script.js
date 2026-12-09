@@ -5,8 +5,9 @@ function showProjects(){
 
     const pages = [
         ["Project 1 - Character Description", "project1/page1.html","Challenge: Buat Description akan suatu karakter."],
-        ["Project 2 - Page Berita", "project2/page1.html","Challenge: Buat Page Berita Anda sendiri."],
+        ["Project 2 - News Page", "project2/page1.html","Challenge: Buat Page Berita Anda sendiri."],
         ["Project 3 - Table Exercise", "project3/page1.html","Challenge: Buat Tabel."],
+        ["Project 4 - Flexbox", "project4/page1.html","Challenge: Buat Halaman Wiki tentang karakter."],
     ];
     
     const container = document.querySelector('.container');
