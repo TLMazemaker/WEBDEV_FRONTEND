@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 4 - Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="../index.html">← Return to index</a>
+    <form action="">
+        <h2>Register</h2>
+        <table>
+            <tr>
+                <td><label for="username">Username</label></td>
+                <td colspan="2"><input type="text" id="username" placeholder="Create your username" required></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td colspan="2"><input type="password" id="password" placeholder="Create your password" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">E-Mail</label></td>
+                <td colspan="2"> <input type="email" id="email" placeholder="Enter your e-mail" required></td>
+            </tr>
+            <tr>
+                <td><label for="gender">Gender</label></td>
+                <td><input type="radio" name="gender" id="male" checked> <label for="male">Male</label></td>
+                <td><input type="radio" name="gender" id="female"> <label for="female">Female</label></td>
+            </tr>
+            <tr>
+                <td><label for="DoB">DoB</label></td>
+                <td colspan="2"><input type="date" id="DoB" required></td>
+            </tr>
+            <tr>
+                <td><label for="subject">Subject</label></td>
+                <td colspan="2"><select id="subject">
+                    <option value="" selected>Scratch Jr.</option>
+                    <option value="">Scratch 3.0</option>
+                    <option value="">Tinkercad</option>
+                    <option value="">Roblox Studio</option>
+                    <option value="">Python</option>
+                    <option value="">C / C++</option>
+                    <option value="">Java</option>
+                    <option value="">Go</option>
+                    <option value="">Rust</option>
+                    <option value="">Web Dev</option>
+                    <option value="">Android Developer</option>
+                    <option value="">IOS Developer</option>
+                    <option value="">Blender</option>
+                    <option value="">Unity</option>
+                    <option value="">AI & Machine Learning</option>
+                </select></td>
+            </tr>
+        </table>
+        <input type="checkbox" id="ToS" required> <label for="ToS">I agree to the Terms of Service</label>
+        <br>
+        <button>Submit</button>
+        <p>Already have an account? Login <a href="page1.html">here.</a></p>
+    </form>
+    <footer>Copyright &copy; <span id="year"></span> Jetrich Khowanto</footer>
+    <script src="../script.js"></script>
+</body>
+</html>
