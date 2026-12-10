@@ -3,27 +3,38 @@ body {
     margin: 0;
 }
 
-nav, footer {
+footer {
     background-color: #ffffff;
     padding: 2.5% 1.5%;
     margin: 1.5%;
     border-radius: 10px;
-}
-
-footer {
     text-align: center;
 }
 
-nav a {
-    text-decoration: none;
-    color: #000000;
-    padding: 0 1.5%;
-    transition: background-color 0.3s;
-}
 
-nav a:hover {
-    cursor: pointer;
-    background-color: #c6c6c6;
+nav {
+    background-color: #ffffff;
+    margin: 1.5%;
+    border-radius: 10px;
+    padding: 1.5%;
+
+    li {
+        display: inline-block;
+        padding: 0 1.5%;
+    
+        a {
+            text-decoration: none;
+            color: #000000;
+            transition: background-color 0.3s;
+        }
+        
+        a:hover {
+            cursor: pointer;
+            background-color: #c6c6c6;
+        }
+    
+    }
+
 }
 
 .banner {
