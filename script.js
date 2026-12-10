@@ -8,6 +8,7 @@ function showProjects(){
         ["Project 2 - News Page", "project2/page1.html","Challenge: Buat Page Berita Anda sendiri."],
         ["Project 3 - Table Exercise", "project3/page1.html","Challenge: Buat Tabel."],
         ["Project 4 - Flexbox", "project4/page1.html","Challenge: Buat Halaman Wiki tentang karakter."],
+        ["Project 5 - Image Grid", "project5/page1.html","Challenge: Buat Kolase berisikan gambar."],
     ];
     
     const container = document.querySelector('.container');
