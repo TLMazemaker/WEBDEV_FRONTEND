@@ -10,7 +10,7 @@ function showProjects(){
         ["Project 4 - Forms", "project4/page1.html","Challenge: Buat Form beserta komponen-komponennya."],
         ["Project 5 - Flexbox", "project5/page1.html","Challenge: Buat Halaman Wiki tentang karakter."],
         ["Project 6 - Image Grid", "project6/page1.html","Challenge: Buat Kolase berisikan gambar."],
-        ["Project 7 - Free Project", "project7/page1.html","Challenge: Buat Website dengan inspirasi sendiri."],
+        ["Project 7 - Free Project I", "project7/page1.html","Challenge: Buat Website dengan inspirasi sendiri."],
     ];
     
     const container = document.querySelector('.container');
