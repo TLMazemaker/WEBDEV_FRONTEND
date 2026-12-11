@@ -22,6 +22,7 @@ function showProjects(){
         anchor.href = page[1];
         
         let heading = document.createElement('h2');
+        heading.className = "pageTitle";
         heading.innerHTML = page[0];
         anchor.appendChild(heading);
 
