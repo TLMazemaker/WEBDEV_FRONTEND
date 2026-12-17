@@ -12,6 +12,7 @@ function showProjects(){
         ["Project 6 - Image Grid", "project6/page1.html","Challenge: Buat Kolase berisikan gambar."],
         ["Project 7 - Free Project I", "project7/page1.html","Challenge: Buat Website dengan inspirasi sendiri."],
         ["Project 8 - Responsive Website", "project8/page1.html","Challenge: Buat Website yang layout berubah sesuai ukuran layar device."],
+        ["Project 9 - Free Project II", "project9/page1.html","Challenge: Buat Website menggunakan semua konsep yang sudah dipelajari."],
     ];
     
     const container = document.querySelector('.container');
