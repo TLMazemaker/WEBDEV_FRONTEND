@@ -1,0 +1,164 @@
+body {
+    background-color: #c6c6c6;
+}
+
+nav {
+    background-color: #ffffff;
+    border-radius: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+nav ul li {
+    display: inline-block;
+    padding: 1.5%;
+}
+
+nav ul li a {
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.5s;
+}
+
+nav ul li a:hover {
+    color: #b042ff;
+}
+
+#heading {
+    margin-left: 1%;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding: 1%;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+
+.container .cover p {
+    text-align: center;
+}
+
+.cover a img, .cover img {
+    width: 300px;
+    height: 450px;
+    transition: transform 0.5s;
+    border-radius: 10px;
+    opacity: 1;
+}
+
+.cover {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 0.5s;
+    align-items: center;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    0% {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+footer {
+    background-color: #ffffff;
+    padding: 2.5%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#about {
+    background-color: #ffffff;
+    padding: 1.5%;
+    border-radius: 10px;
+    width: 300px;
+    position: fixed;
+    bottom: 100px;
+}
+
+#about p {
+    text-align: justify;
+}
+
+iframe {
+    border-radius: 10px;
+}
+
+.descriptions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.description {
+    background-color: #ffffff;
+    padding: 2%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    width: 600px;
+}
+
+.description p {
+    text-align: justify;
+}
+
+#modal {
+    position: absolute;
+    opacity: 0;
+}
+
+#modal:target {
+    opacity: 1;
+    background: rgba(115, 115, 115, 0.8);
+    backdrop-filter: blur(5px);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#modal-content {
+    background-color: #ffffff;
+    padding: 2%;
+    border-radius: 10px;
+}
+
+#modal-content a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.animes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 2cqh;
+    border-radius: 10px;
+    text-align: center;
+    width: fit-content;
+    margin: 15px auto;
+}
