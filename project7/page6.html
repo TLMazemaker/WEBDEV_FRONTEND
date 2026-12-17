@@ -24,15 +24,26 @@
     
         <form id="my-form" action="">
             <h2>Daftar</h2>
-            <label for="username">Username:</label>
-            <input type="text" id="username" name="username" placeholder="Buat username" autocomplete="off" required> <br>
-            <label for="password">Password:</label>
-            <input type="password" id="password" name="password" placeholder="Buat password" required> <br>
-            <label for="gender">Jenis Kelamin</label>
-            <input type="radio" name="gender" value="male" id="male" checked> <label for="male">Laki-laki</label>
-            <input type="radio" name="gender" value="female" id="female"> <label for="female">Perempuan</label> <br>
-            <label for="dob">Tanggal Lahir</label>
-            <input type="date" id="dob" name="dob" required> <br> <br>
+            <table>
+                <tr>
+                    <td><label for="username">Username:</label></td>
+                    <td colspan="2"><input type="text" id="username" name="username" placeholder="Buat username" autocomplete="off" required></td>
+                </tr>
+                <tr>
+                    <td><label for="password">Password:</label></td>
+                    <td colspan="2"><input type="password" id="password" name="password" placeholder="Buat password" required></td>
+                </tr>
+                <tr>
+                    <td><label for="gender">Jenis Kelamin</label></td>
+                    <td><input type="radio" name="gender" value="male" id="male" checked> <label for="male">Laki-laki</label></td>
+                    <td><input type="radio" name="gender" value="female" id="female"> <label for="female">Perempuan</label></td>
+                </tr>
+                <tr>
+                    <td><label for="dob">Tanggal Lahir</label></td>
+                    <td colspan="2"><input type="date" id="dob" name="dob" required></td>
+                </tr>
+            </table>
+            
             <input type="submit">
 
             <p>Sudah punya akun? Login <a href="page5.html">disini.</a></p>
