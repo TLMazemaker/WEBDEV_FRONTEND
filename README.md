@@ -1,8 +1,6 @@
 # **WEB DEV FRONT END PROJECTS**
 
-
 ## Patch 2.0.x - December 17, 2026
-***
 
 I should've made this from the beginning but oh well...
 
