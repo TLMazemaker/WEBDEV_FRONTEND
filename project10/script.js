@@ -52,4 +52,16 @@ function calculateBMI(){
     statusText.style.color = color;
 }
 
+function login(){
+    let inputs = document.querySelectorAll('input');
+    let username = inputs[0].value;
+    let password = inputs[1].value;
+
+    if (username == "admin" && password == "123"){
+        alert("Success! Welcome, Admin!");
+    } else {
+        alert("Incorrect Username or Password!");
+    }
+}
+
 document.querySelector('form').addEventListener('submit', (event) => event.preventDefault());
