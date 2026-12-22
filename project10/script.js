@@ -3,6 +3,11 @@ function calculate(symbol){
     let firstNumber = numbers[0].value;
     let secondNumber = numbers[1].value;
 
+    if (firstNumber < 0 || secondNumber < 0){
+        alert("Number cannot be negative!");
+        return;
+    }
+
     let result;
 
     if (symbol == "+"){
