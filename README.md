@@ -7,6 +7,7 @@ This update adds some things to the index site, such as:
 - Added page1.html in **Project 10** that acts as a Basic calculator form.
 - Modified anchor tag in **Project 10** navbar to now becoming bold when said page is active.
 - Added page2.html in **Project 10** that acts a BMI Calculator.
+- Added page3.html in **Project 10** that acts as a Login Form.
 
 ---
 ## Patch 2.0.x - December 17, 2026
