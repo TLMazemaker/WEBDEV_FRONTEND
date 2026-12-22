@@ -20,6 +20,10 @@ nav {
         a:hover, .active {
             color: #3c7bf9;
         }
+
+        .active {
+            font-weight: bold;
+        }
     }
 }
 
@@ -28,7 +32,7 @@ form {
     width: fit-content;
     border-radius: 20px;
     padding: 2.5%;
-    margin: 25% auto;
+    margin: 5% auto;
 }
 
 footer {
@@ -37,4 +41,8 @@ footer {
     bottom: 0;
     left: 0;
     right: 0;
+}
+
+#status {
+    font-weight: bold;
 }

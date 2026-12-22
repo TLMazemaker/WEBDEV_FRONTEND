@@ -22,4 +22,34 @@ function calculate(symbol){
     document.querySelector('#result').innerHTML = "Result: "+result;
 }
 
+function calculateBMI(){
+    let weight = document.querySelector("#weight").value;
+    let height = document.querySelector("#height").value;
+
+    height /= 100;
+
+    let BMI = weight / (height * height);
+
+    document.querySelector('#bmi').innerHTML = "BMI Score: " + BMI;
+    let status;
+    let color;
+
+    if (BMI < 18.5) {
+        status = "Underweight";
+        color = "orange";
+    } else if (BMI < 25){
+        status = "Normal";
+        color = "green";
+    } else if (BMI < 30) {
+        status = "Overweight";
+        color = "blue";
+    } else {
+        status = "Obese";
+        color = "red";
+    }
+    let statusText = document.querySelector("#status");
+    statusText.innerHTML = "Status: " + status;
+    statusText.style.color = color;
+}
+
 document.querySelector('form').addEventListener('submit', (event) => event.preventDefault());
