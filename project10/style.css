@@ -1,0 +1,10 @@
+body {
+    background-color: #c6c6c6;
+}
+
+form {
+    background-color: #ffffff;
+    width: fit-content;
+    border-radius: 20px;
+    padding: 1.5%;
+}
