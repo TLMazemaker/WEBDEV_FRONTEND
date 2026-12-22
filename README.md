@@ -1,5 +1,12 @@
 # **WEB DEV FRONT END PROJECTS**
 
+## Patch 2.1.x - December 22, 2026
+
+This update adds some things to the index site, such as:
+- **Project 10** is here! The start of the starter project for Front End Part II.
+- Added page1.html in **Project 10** that acts as a Basic calculator form.
+
+---
 ## Patch 2.0.x - December 17, 2026
 
 I should've made this from the beginning but oh well...
