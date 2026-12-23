@@ -4,6 +4,7 @@
 This is a minor update that focuses on page1.html in **Project 10** that involves:
 - Fixed a bug that causes math operations to behave differently due to how javaScript handles form data.
 - Form in page1.html now accepts negative number.
+- Deleted unused files in projects/ folder.
 
 ---
 ## Patch 2.1.x - December 22, 2026
